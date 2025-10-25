@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>数字展销平台</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "微软雅黑", sans-serif;
+            background-color: #eeebeb;
+        }
+        /* 头部区域 */
+        .header {
+            width: 100%;
+            height: 80px;
+            background-color: #f33232;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        .logo {
+            float: left;
+            width: 120px;
+            height: 80px;
+            line-height: 80px;
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #d11818;
+            cursor: pointer;
+        }
+        .nav {
+            float: left;
+            margin-left: 50px;
+        }
+        .nav ul {
+            list-style: none;
+        }
+        .nav ul li {
+            float: left;
+            margin-right: 30px;
+            line-height: 80px;
+        }
+        .nav ul li a {
+            text-decoration: none;
+            color: #666;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .nav ul li a:hover {
+            color: #ff9900;
+            cursor: pointer;
+        }
+        /* 主体内容区 */
+        .container {
+            width: 1200px;
+            margin: 20px auto;
+            overflow: hidden;
+        }
+        .left-column {
+            float: left;
+            width: 220px;
+            background-color: #fff;
+            padding: 20px;
+            margin-right: 20px;
+            position: relative;
+        }
+        .category-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .category-list {
+            list-style: none;
+        }
+        .category-list li {
+            margin-bottom: 10px;
+        }
+        .category-list li a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .category-list li a:hover {
+            color: #ff9900;
+            cursor: pointer;
+        }
+        .middle-column {
+            float: left;
+            width: 700px;
+            background-color: #fff;
+            padding: 20px;
+            margin-right: 20px;
+        }
+        .hot-title, .new-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+            border-bottom: 2px solid #ff9900;
+            padding-bottom: 5px;
+        }
+        .hot-books {
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        .book-item {
+            float: left;
+            width: 220px;
+            margin-right: 15px;
+            margin-bottom: 15px;
+            border: 1px solid #eee;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .book-item:hover {
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            cursor: pointer;
+        }
+        .book-img {
+            width: 200px;
+            height: 280px;
+            margin-bottom: 10px;
+        }
+        .book-name {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 5px;
+        }
+        .book-price {
+            font-size: 16px;
+            color: #ff3300;
+            font-weight: bold;
+        }
+        .new-books table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .new-books table tr {
+            border-bottom: 1px solid #eee;
+        }
+        .new-books table tr:last-child {
+            border-bottom: none;
+        }
+        .new-books table td {
+            padding: 10px 0;
+        }
+        .new-books table td img {
+            width: 80px;
+            height: 110px;
+        }
+        .new-books table td a {
+            text-decoration: none;
+            color: #666;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .new-books table td a:hover {
+            color: #ff9900;
+            cursor: pointer;
+        }
+        .new-books table td .price {
+            color: #ff3300;
+            font-weight: bold;
+        }
+        .right-column {
+            float: left;
+            width: 220px;
+            background-color: #fff;
+            padding: 20px;
+        }
+        .promotion-title {
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .promotion-item {
+            margin-bottom: 15px;
+            cursor: pointer;
+        }
+        .promotion-item:hover {
+            opacity: 0.8;
+            cursor: pointer;
+        }
+        .promotion-img {
+            width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- 头部区域 -->
+    <div class="header">
+        <div class="logo">秋分展销</div>
+        <div class="nav">
+            <ul>
+                <li><a href="#">首页</a></li>
+                <li><a href="#">图书分类</a></li>
+                <li><a href="#">热门推荐</a></li>
+                <li><a href="#">新书上市</a></li>
+                <li><a href="#">促销活动</a></li>
+            </ul>
+        </div>
+    </div>
+    <!-- 主体内容区 -->
+    <div class="container">
+        <div class="left-column">
+            <h3 class="category-title">图书分类</h3>
+            <ul class="category-list">
+                <li><a href="#">小说</a></li>
+                <li><a href="#">传记</a></li>
+                <li><a href="#">历史</a></li>
+                <li><a href="#">哲学</a></li>
+                <li><a href="#">经济</a></li>
+                <li><a href="#">科普</a></li>
+                <li><a href="#">艺术</a></li>
+            </ul>
+        </div>
+        <div class="middle-column">
+            <h3 class="hot-title">热门推荐</h3>
+            <div class="hot-books">
+                <div class="book-item">
+                    <img src="橘子不是唯一的水果.jpg" alt="图书1" class="book-img">
+                    <div class="book-name">橘子不是唯一的水果</div>
+                    <div class="book-price">¥59.00</div>
+                </div>
+                <div class="book-item">
+                    <img src="当光有了形状.jpg" alt="图书2" class="book-img">
+                    <div class="book-name">当光有了形状</div>
+                    <div class="book-price">¥45.00</div>
+                </div>
+                <div class="book-item">
+                    <img src="不晚.jpg" alt="图书3" class="book-img">
+                    <div class="book-name">不晚</div>
+                    <div class="book-price">¥68.00</div>
+                </div>
+            </div>
+            <h3 class="new-title">新书上市</h3>
+            <div class="new-books">
+                <table>
+                    <tr>
+                        <td><img src="行为心理学.jpg" alt="新书1"></td>
+                        <td><a href="#">行为心理学</a></td>
+                        <td class="price">¥32.00</td>
+                    </tr>
+                    <tr>
+                        <td><img src="月亮与六便士.jpg" alt="新书2"></td>
+                        <td><a href="#">月亮与六便士</a></td>
+                        <td class="price">¥48.00</td>
+                    </tr>
+                    <tr>
+                        <td><img src="自卑与超越.jpg" alt="新书3"></td>
+                        <td><a href="#">自卑与超越</a></td>
+                        <td class="price">¥55.00</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+        <div class="right-column">
+            <h3 class="promotion-title">促销信息</h3>
+            <div class="promotion-item">
+                <img src="精装三册.jpg" alt="促销1" class="promotion-img">
+            </div>
+            <div class="promotion-item">
+                <img src="第七天.jpg" alt="促销2" class="promotion-img">
+            </div>
+        </div>
+    </div>
+</body>
+</html>
